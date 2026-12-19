@@ -3,6 +3,8 @@
 Real-time fire and person detection on aerial (UAV/drone) video, written in **C++17** with a **Qt 6** desktop interface and **ONNX Runtime** inference on the GPU (DirectML) or CPU.
 The model is the YOLOv8s network trained in [yolov8-drone-fire-person-detection](https://github.com/RumeysaYucel17/yolov8-drone-fire-person-detection) (validation mAP50 0.84), exported to ONNX.
 
+> 🇹🇷 Türkçe özet için: [Türkçe Özet](#türkçe-özet)
+
 ![Screenshot](docs/screenshot.png)
 
 ## Features
